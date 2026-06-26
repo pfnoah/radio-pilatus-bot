@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local environments and secrets
+.venv/
+venv/
+env/
+.env
+*.env
+
+# Runtime data
+song_data_*.json
+*.log
+
+# Build/package output
+build/
+dist/
+*.spec
+*.exe
+*.pyz
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
